@@ -13,19 +13,19 @@
   "dependencies": {
     "@react-three/drei": "^9.102.6",
     "@react-three/fiber": "^8.16.1",
-    "@tauri-apps/api": "^2.0.0",
-    "lucide-react": "^1.72.0",
+    "@tauri-apps/api": "^2.13.0",
+    "lucide-react": "^1.94.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "three": "^0.187.0"
   },
   "devDependencies": {
-    "@tauri-apps/cli": "^2.0.0",
+    "@tauri-apps/cli": "^2.13.1",
     "@types/react": "^18.2.0",
     "@types/react-dom": "^18.2.0",
     "@types/three": "^0.187.0",
     "@vitejs/plugin-react": "^5.2.0",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.8"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
   }
 }
